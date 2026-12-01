@@ -1,0 +1,5 @@
+see the sign in page behaviour in mobile, when keyboard opens he footer also jumps up, i dont need that footer stuicky or covered in mobile. but needs in desktop.
+
+---
+
+npm run dev --host will this work on mobile?
